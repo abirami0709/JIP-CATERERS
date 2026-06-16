@@ -49,7 +49,7 @@ const active = items.findIndex((item) => item.path === location.pathname);
   }, [active]);
 
   return (
-    <div className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-full max-w-6xl px-4">
+    <div className="fixed top-4 right-4 z-50 w-full max-w-4xl px-4">
       <div
         ref={containerRef}
         className="relative flex items-center justify-between bg-[#F5E6D3] shadow-xl rounded-full px-2 py-2 border border-[#EEE6D8]"

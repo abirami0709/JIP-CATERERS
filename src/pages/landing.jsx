@@ -23,7 +23,7 @@ function Landing() {
   <img
     src={logo1}
     alt="JIP Caterers"
-    className="w-28 sm:w-28 md:w-24 lg:w-[300px]"
+    className="w-28 sm:w-28 md:w-28 lg:w-[300px]"
     />
     </div>
 
@@ -128,7 +128,7 @@ function Landing() {
           <motion.div
             initial={{ opacity: 0, x: 60 }}
             animate={{ opacity: 1, x: 0 }}
-            className="absolute -right-40 -bottom-10 hidden lg:flex justify-end items-end pointer-events-none w-[80%] h-full"
+            className="absolute -right-40 -bottom-30 hidden lg:flex justify-end items-end pointer-events-none w-[80%] h-full"
           >
             <motion.img
               src={foodPlatter}
