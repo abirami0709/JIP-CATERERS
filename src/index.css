@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@keyframes shimmer {
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.card {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.card:hover {
+  animation-play-state: paused;
+}
+
+@keyframes floatCard {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
